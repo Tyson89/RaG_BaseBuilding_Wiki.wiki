@@ -27,7 +27,8 @@
 
 # DEFAULT CONSTRUCTION MATERIAL AMOUNT:
 
-```WALL:                           4 logs, 10 planks and 25 nails.
+```
+WALL:                           4 logs, 10 planks and 25 nails.
 LOW WALL:                       2 logs, 5 planks and 15 nails.
 PILLAR:                         1 log, 5 planks and 5 nails.
 STAIRS:                         2 logs, 10 planks and 15 nails.
@@ -52,7 +53,8 @@ RAMP:                           2 logs, 10 planks and 15 nails.
 FLOOR HATCH FRAME:		4 logs, 10 planks and 20 nails.
 FLOOR HATCH DOOR:		5 planks and 5 nails.
 FLOOR HATCH STAIRCASE:		20 planks and 10 nails.
-FLOOR HATCH LADDER:		5 planks and 10 nails.```
+FLOOR HATCH LADDER:		5 planks and 10 nails.
+```
 
 # Donations
 
