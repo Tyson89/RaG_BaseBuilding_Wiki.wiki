@@ -18,10 +18,10 @@
 
 # Controls and Placement options
 
-Press **ARROW DOWN** to **enable** snapping.
-Press **ARROW DOWN** to **disable** snapping
-Press **ARROW UP** to **rotate** with MouseWheel at the current snapping point.
-Press **ARROW RIGHT** to cycle through the various snap points.
+* Press **ARROW DOWN** to **enable** snapping.
+* Press **ARROW DOWN** to **disable** snapping
+* Press **ARROW UP** to **rotate** with MouseWheel at the current snapping point.
+* Press **ARROW RIGHT** to cycle through the various snap points.
 
 *You can change those Keybinds in the DayZ Menu Settings.*
 
@@ -53,3 +53,39 @@ FLOOR HATCH FRAME:		4 logs, 10 planks and 20 nails.
 FLOOR HATCH DOOR:		5 planks and 5 nails.
 FLOOR HATCH STAIRCASE:		20 planks and 10 nails.
 FLOOR HATCH LADDER:		5 planks and 10 nails.```
+
+# Donations
+
+[Ko-fi (Paypal)](https://ko-fi.com/rag_tyson)
+
+# Additional Info
+
+This Mod was initially commissioned by Spud and made by Chopper.
+Over the last 2+ years, i maintained, updated, fixed textures, added features and optimized it.
+
+# Translators
+
+* Spanish - El Susurrador
+* Hungarian - MaTriX
+* Portuguese - ujniher
+* Czech - PepanTheOriginal
+* Polish - Szmer(Kurwa)
+* French - Oliver Jean du Plessis
+* English - Van
+* Russian - sunsimarge
+* Chinese - linxianxian (林恩贤)
+* German - Me :)
+
+# Credits
+
+* Spud & DDU Community
+* Chopper from BaseBuildingPlus
+
+# Monetization and Repacking
+
+This mod is not allowed to be monetized, repacked or reuploaded.
+However, you are allowed to use this Mod on your approved Monetized Server, as long as this Mod is not part of the Monetization.
+
+read more here: [Monetization](https://www.bohemia.net/monetization)
+
+Any "Can i repack" questions will be ignored. The Answer is no. Don't even ask.
