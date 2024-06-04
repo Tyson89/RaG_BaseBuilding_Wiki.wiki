@@ -11,9 +11,12 @@
 - Native Expansion Codelock Mod support
 - Door automatically closes after a Server Restart (if left open)
 - Barbed Wire, Camo nets and Xmas Lights can be added to certain parts.
-
+ 
+ 
 ## KIT - Craft any kit by combining 4 Planks and 10 Nails.
-
+ 
+ 
+ 
 ### The construction amount of every single part is adjustable through the JSON file
 
 # DEFAULT CONSTRUCTION MATERIAL AMOUNT:
