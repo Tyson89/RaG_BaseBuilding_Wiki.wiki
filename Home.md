@@ -2,7 +2,6 @@
 
 # Features
 
-**- Every single construction part of each Base Building Item is adjustable through the JSON file**
 - Can be secured with Codelocks or Combinationlocks
 - Raiding works the same as Vanilla
 - BreachingCharge Mod compatible
@@ -13,9 +12,13 @@
 - Door automatically closes after a Server Restart (if left open)
 - Barbed Wire, Camo nets and Xmas Lights can be added to certain parts.
 
-# KIT - Craft any kit by combining 4 Planks and 10 Nails.
+## KIT - Craft any kit by combining 4 Planks and 10 Nails.
 
-## NOTE: After placing a kit, you need to add the following required materials and then build the part with a hammer or hatchet:
+### The construction amount of every single part is adjustable through the JSON file
+
+
+
+# DEFAULT CONSTRUCTION MATERIAL AMOUNT:
 
 ```WALL:                           4 logs, 10 planks and 25 nails.
 LOW WALL:                       2 logs, 5 planks and 15 nails.
