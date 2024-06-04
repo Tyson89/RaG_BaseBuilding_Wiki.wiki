@@ -4,19 +4,16 @@
 
 - Can be secured with Codelocks or Combinationlocks
 - Raiding works the same as Vanilla
-- BreachingCharge Mod compatible
+- Compatible with BreachingCharge
 - Windows are openable
 - You can Hide/Show the Inventory
 - Native Codelock Mod support
 - Native Expansion Codelock Mod support
 - Door automatically closes after a Server Restart (if left open)
 - Barbed Wire, Camo nets and Xmas Lights can be added to certain parts.
- 
- 
+
 ## KIT - Craft any kit by combining 4 Planks and 10 Nails.
- 
- 
- 
+
 ### The construction amount of every single part is adjustable through the JSON file
 
 # DEFAULT CONSTRUCTION MATERIAL AMOUNT:
@@ -31,8 +28,8 @@ FOUNDATION:                     4 logs, 15 planks and 30 nails.
 FLOOR:                          2 logs, 10 planks and 25 nails.
 FLAT ROOF:                      2 logs, 10 planks and 25 nails.
 ANGLED ROOF:                    4 logs, 15 planks and 25 nails.
-ROOF END LEFT:                  5 planks and 5 nails.
-ROOF END RIGHT:                 5 planks and 5 nails.
+ROOF END LEFT:                  5 planks and 5 nails.------------------> Gets built as part of the ANGLED ROOF
+ROOF END RIGHT:                 5 planks and 5 nails.------------------> Gets built as part of the ANGLED ROOF
 WINDOW FRAME:                   4 logs,10 planks and 25 nails.
 WINDOW                          5 planks and 5 nails.
 SMALL WINDOW FRAME:             4 logs, 10 planks and 25 nails.
