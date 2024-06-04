@@ -16,6 +16,15 @@
 
 ### The construction amount of every single part is adjustable through the JSON file
 
+# Controls and Placement options
+
+Press **ARROW DOWN** to **enable** snapping.
+Press **ARROW DOWN** to **disable** snapping
+Press **ARROW UP** to **rotate** with MouseWheel at the current snapping point.
+Press **ARROW RIGHT** to cycle through the various snap points.
+
+*You can change those Keybinds in the DayZ Menu Settings.*
+
 # DEFAULT CONSTRUCTION MATERIAL AMOUNT:
 
 ```WALL:                           4 logs, 10 planks and 25 nails.
