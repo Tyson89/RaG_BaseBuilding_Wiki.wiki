@@ -2,7 +2,7 @@
 
 # Features
 
-- Every single construction part of each Base Building Item is adjustable through the JSON file
+**- Every single construction part of each Base Building Item is adjustable through the JSON file**
 - Can be secured with Codelocks or Combinationlocks
 - Raiding works the same as Vanilla
 - BreachingCharge Mod compatible
