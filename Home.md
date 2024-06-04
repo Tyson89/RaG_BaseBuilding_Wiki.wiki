@@ -16,8 +16,6 @@
 
 ### The construction amount of every single part is adjustable through the JSON file
 
-
-
 # DEFAULT CONSTRUCTION MATERIAL AMOUNT:
 
 ```WALL:                           4 logs, 10 planks and 25 nails.
