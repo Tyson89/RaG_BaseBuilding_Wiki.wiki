@@ -43,3 +43,4 @@ FLOOR HATCH FRAME:		4 logs, 10 planks and 20 nails.
 FLOOR HATCH DOOR:		5 planks and 5 nails.
 FLOOR HATCH STAIRCASE:		20 planks and 10 nails.
 FLOOR HATCH LADDER:		5 planks and 10 nails.
+***
