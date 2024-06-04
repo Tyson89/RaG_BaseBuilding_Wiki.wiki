@@ -18,7 +18,7 @@
 ## NOTE: After placing a kit, you need to add the following required materials and then build the part with a hammer or hatchet:
 
 `WALL:                           4 logs, 10 planks and 25 nails.`
-LOW WALL:                       2 logs, 5 planks and 15 nails.
+`LOW WALL:                       2 logs, 5 planks and 15 nails.`
 PILLAR:                         1 log, 5 planks and 5 nails.
 STAIRS:                         2 logs, 10 planks and 15 nails.
 STAIRCASE:                      2 logs, 15 planks and 60 nails.
