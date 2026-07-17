@@ -6,7 +6,7 @@
 | --- | --- |
 | Vanilla Combination Lock | Supported on completed door/gate structures and the floor hatch. |
 | Codelock Mod | Conditional integration exists under the `CodeLock` compile flag. Windows are excluded. |
-| Expansion Code Lock | No integration is present in the analyzed source; support is not claimed. |
+| Expansion Code Lock | No support. |
 
 Removing a constructed gate or door stage unlocks its attached vanilla Combination Lock. The Codelock compatibility path also unlocks a Codelock when the protected door stage is dismantled.
 
