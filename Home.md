@@ -31,7 +31,6 @@ RaG Core is a hard dependency. Load `RaG_Core` before `RaG_BaseBuilding` on both
 - Hide/show actions for supported attachment and storage inventories.
 - Configurable crafting, material costs, action times, tool wear, placement rules, and damage policy.
 
-Expansion Code Lock is not referenced by the current source and is therefore not claimed as supported here.
 
 ## Support the project
 
