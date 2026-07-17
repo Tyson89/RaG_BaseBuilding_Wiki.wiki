@@ -1,5 +1,3 @@
-![](https://i.postimg.cc/T1PxNBr6/Ra-G-Base-Building-Wiki.png)
-
 # Features
 
 - Can be secured with Codelocks or Combinationlocks
