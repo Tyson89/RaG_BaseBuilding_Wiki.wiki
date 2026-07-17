@@ -1,6 +1,6 @@
 # Construction Materials
 
-These are the default `PartCosts` values from configuration version 2. Server owners can change them in `RaG_BaseBuilding.json`.
+These are the version 2 `PartCosts` values in the supplied server configuration. They also match the analyzed source defaults. Server owners can change them in `RaG_BaseBuilding.json`.
 
 | Internal part | Building stage | Logs | Planks | Nails | Metal sheets |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -44,5 +44,7 @@ These are the default `PartCosts` values from configuration version 2. Server ow
 
 > [!NOTE]
 > Wooden storage is built in three stages. Its combined default cost is 1 log, 15 planks, and 30 nails.
+
+Repairing consumes a reduced percentage of the relevant stage cost, with a minimum of one unit for each material that stage normally uses. Dismantling a normal construction stage refunds its full configured cost as stacks on the ground. Destroying a stage does not use this refund path. The separate floor-hatch ladder uses a custom dismantle action and does not refund its materials.
 
 See [Server configuration](Server-Configuration) for the complete JSON file and explanations of every setting.
