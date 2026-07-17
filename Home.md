@@ -7,6 +7,7 @@ RaG BaseBuilding expands DayZ base construction with modular building parts, sna
 - [Getting started](Getting-Started) — craft a kit and learn the placement controls.
 - [Construction materials](Construction-Materials) — default material costs for every building part.
 - [Server configuration](Server-Configuration) — information for server owners.
+- [RaG Core configuration](https://github.com/Tyson89/RaG_Core_Wiki/wiki/Server-Configuration) — shared dependency and logging settings.
 - [Credits and permissions](Credits-and-Permissions) — project history, translators, usage rules, and support links.
 
 ## Highlights
